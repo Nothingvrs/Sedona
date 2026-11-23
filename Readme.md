@@ -1,43 +1,47 @@
-# Личный проект «Седона»
+# Sedona — туристический сайт
 
-* Студент: [Роман Верещагин](https://up.htmlacademy.ru/htmlcss/21/user/479791).
-* Наставник: [Дмитрий Иовлев](https://htmlacademy.ru/profile/skywalker)
+Промо-сайт городка Седона (Аризона): главная страница с пятью причинами посетить город, поиск гостиницы, каталог отелей с фильтрами и страницы отелей.
 
----
+**Демо:** <https://nothingvrs.github.io/Sedona/>
 
-_Не удаляйте и не обращайте внимание на файлы:_<br>
-_`.editorconfig`, `.gitattributes`, `.gitignore`, `Contributing.md`, `Readme.md`._
+| Главная | Каталог отелей | Страница отеля |
+| --- | --- | --- |
+| ![Главная](screenshots/sedona-index-1200.png) | ![Каталог](screenshots/sedona-hotels-1200.png) | ![Отель](screenshots/hotel-amararesort-1200.png) |
 
----
+## Стек
 
-### Памятка
+- HTML5, CSS (normalize.css + авторская вёрстка)
+- Ванильный JS: модальное окно поиска, валидация формы, сохранение данных в localStorage
+- Шрифты PT Sans (Google Fonts)
 
-#### 1. Зарегистрируйтесь на Гитхабе
+## Страницы
 
-Если у вас ещё нет аккаунта на [github.com](https://github.com/join), скорее зарегистрируйтесь.
+- `index.html` — главная: баннер, 5 причин посетить Седону, форма поиска гостиницы с датами, карта штата
+- `catalog.html` — каталог: фильтры (инфраструктура, тип жилья, стоимость), сортировка, карточки отелей
+- `hotels-amararesort.html`, `hotels-desertquail.html`, `hotels-villaspocodiablo.html` — страницы отелей с описанием и бронированием
 
-#### 2. Создайте форк
+## Что реализовано
 
-[Откройте мастер-репозиторий](https://github.com/htmlacademy-htmlcss/479791-sedona) и нажмите кнопку «Fork» в правом верхнем углу. Репозиторий из Академии скопируется в ваш аккаунт.
+- Семантическая вёрстка двух макетов: промо-страница и каталог
+- Форма поиска: чекбоксы, ползунок стоимости, календари дат, счётчики гостей
+- Фильтры каталога и карточки отелей со звёздами и рейтингом
+- Модальное окно поиска (JS), валидация формы, сохранение значений в localStorage
 
-<img width="769" alt="" src="https://user-images.githubusercontent.com/10909/29037949-67a635d6-7bae-11e7-9f2f-1a48fde231b9.jpg">
+## Структура
 
-Получится вот так:
+```
+index.html, catalog.html, hotels-*.html   страницы
+css/    normalize.min.css, styles.css / styles.min.css
+js/     script.js / script.min.js
+img/    изображения
+screenshots/   скриншоты для README
+```
 
-<img width="769" alt="" src="https://user-images.githubusercontent.com/10909/29037953-6a8a7384-7bae-11e7-83ac-59603b1d696c.jpg">
+## Запуск
 
-#### 3. Клонируйте репозиторий на свой компьютер
+Сайт статический — достаточно открыть `index.html` в браузере.
 
-Будьте внимательны: нужно клонировать свой репозиторий (форк), а не репозиторий Академии. Нажмите кнопку «Clone or download», а затем «Open in Desktop», чтобы клонировать репозиторий через программу [GitHub Desktop](https://desktop.github.com):
+## Учебный проект
 
-<img width="769" alt="" src="https://user-images.githubusercontent.com/10909/29037955-6c20c16c-7bae-11e7-9e1a-c52010042976.jpg">
-
-Программа клонирует репозиторий на ваш компьютер и подготовит всё необходимое для старта работы.
-
-#### 4. Начинайте обучение!
-
----
-
-<a href="https://htmlacademy.ru/intensive/htmlcss"><img align="left" width="50" height="50" alt="HTML Academy" src="https://up.htmlacademy.ru/static/img/intensive/htmlcss/logo-for-github-2.png"></a>
-
-Репозиторий создан для обучения на интенсивном онлайн‑курсе «[Профессиональный HTML и CSS, уровень 1](https://htmlacademy.ru/intensive/htmlcss)» от [HTML Academy](https://htmlacademy.ru).
+Курс «[Профессиональный HTML и CSS](https://htmlacademy.ru/intensive/htmlcss)», уровень 1, HTML Academy.
+Автор: [Роман Верещагин](https://github.com/Nothingvrs).
